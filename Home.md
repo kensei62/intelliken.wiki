@@ -1,3 +1,3 @@
-``Welcome to the intelliken wiki!
+# Welcome to the intelliken wiki!
 
 ok
